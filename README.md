@@ -6,16 +6,13 @@ A proposta era estudar como funcionam ataques de força bruta em serviços de
 rede — FTP, formulário web (DVWA) e SMB — usando o Medusa no Kali Linux, num
 laboratório isolado, e entender como se defender disso.
 
-> **Status dessa entrega: estudo teórico/documentado, não execução real.**
-> Não foi possível rodar os ataques nos ambientes montados na máquina
-> atual (Kali + Metasploitable2/DVWA), então nada aqui foi executado de
-> fato — os comandos abaixo são o resultado do meu estudo da sintaxe real
-> do Medusa na documentação oficial, não prints de um ataque acontecendo.
-> O próprio enunciado deixa esse formato valendo: *"você pode [...] apenas
-> documentar em detalhes o que aprendeu, com estudos, reflexões e exemplos
-> de código"*. Assim que o ambiente estiver pronto, volto aqui pra rodar
-> os ataques e trocar isso por prints reais (ver [Próximos
-> passos](#próximos-passos)).
+> **Natureza desta entrega:** estudo teórico e documentado, sem execução em
+> ambiente real — não foi possível rodar os ataques nos ambientes montados
+> na máquina atual (Kali + Metasploitable2/DVWA). Os comandos abaixo são o
+> resultado do estudo da sintaxe real do Medusa, conforme a documentação
+> oficial. O enunciado do desafio contempla esse formato de entrega:
+> *"você pode [...] apenas documentar em detalhes o que aprendeu, com
+> estudos, reflexões e exemplos de código"*.
 
 ## 📋 Índice
 
@@ -29,7 +26,6 @@ laboratório isolado, e entender como se defender disso.
 - [Wordlists](#wordlists)
 - [Mitigações e defesa](#mitigações-e-defesa)
 - [Reflexões](#reflexões)
-- [Próximos passos](#próximos-passos)
 - [Aviso legal](#aviso-legal)
 
 ## Objetivo
@@ -172,14 +168,6 @@ Estudando isso, umas coisas ficaram bem claras pra mim:
 - E uma coisa boa de aprender nesses ambientes de propósito vulneráveis
   (Metasploitable2, DVWA): dá pra treinar ataque de verdade sem risco
   nenhum pra ninguém, porque é tudo isolado.
-
-## Próximos passos
-
-- [ ] Montar VMs reais (Kali + Metasploitable2 + DVWA) em rede host-only
-- [ ] Executar os três cenários de verdade e capturar evidências em `/images`
-- [ ] Validar o acesso obtido (login bem-sucedido) e documentar o tempo de
-      cada ataque
-- [ ] Testar uma mitigação (ex: `fail2ban`) e demonstrar o ataque sendo bloqueado
 
 ## Aviso legal
 
